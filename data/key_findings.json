@@ -1,0 +1,126 @@
+{
+  "n_countries": 46,
+  "y0": 2000,
+  "y1": 2024,
+  "n_rows": 1123,
+  "short_series": {
+    "Mauritius": 1,
+    "Mayotte": 22
+  },
+  "missing_mortality_rows": [
+    [
+      "Cabo Verde",
+      2000
+    ]
+  ],
+  "unc_median_rel_width": 0.63,
+  "nga_cases_low": 49100000.0,
+  "nga_cases_high": 92460000.0,
+  "near_zero": [
+    "Botswana",
+    "Cabo Verde",
+    "Algeria",
+    "Mayotte",
+    "Eswatini",
+    "South Africa"
+  ],
+  "no_itn": [
+    "Algeria",
+    "Botswana",
+    "Cabo Verde",
+    "Eswatini",
+    "Mauritius",
+    "Mayotte",
+    "Namibia",
+    "Sao Tome and Principe",
+    "South Africa"
+  ],
+  "itn_use_missing_pct": 17.6,
+  "itn_access_missing_pct": 67.1,
+  "iptp3_missing_pct": 70.6,
+  "cases_2000": 203362279.0,
+  "cases_2015": 214154886.0,
+  "cases_2024": 264778659.0,
+  "deaths_2000": 803875.0,
+  "deaths_2015": 549860.0,
+  "deaths_2024": 578766.0,
+  "deaths_min_year": 2019,
+  "deaths_min": 544801.0,
+  "cases_chg_pct": 30.20047783787867,
+  "deaths_chg_pct": -28.002985538796455,
+  "deaths_chg_from_min_pct": 6.234386500759004,
+  "nga_case_share": 25.858082656359272,
+  "nga_death_share": 31.953700455980353,
+  "top4": [
+    "Nigeria",
+    "Democratic Republic of the Congo",
+    "Uganda",
+    "Ethiopia"
+  ],
+  "top4_cases": 48.83126212100817,
+  "top4_deaths": 50.31040875814034,
+  "n_half": 5,
+  "latest_year": 2024,
+  "nga_cases": 68466353.0,
+  "nga_deaths": 184933.0,
+  "nga_incidence": 294.2517937,
+  "med_incidence": 249.252173,
+  "nga_incidence_rank": 10,
+  "nga_mortality": 79.47972137,
+  "med_mortality": 40.1802749,
+  "nga_mortality_rank": 3,
+  "n_endemic": 39,
+  "nga_dpc": 2.7010785867329608,
+  "med_dpc": 1.944203614724291,
+  "nga_dpc_rank": 11,
+  "mortality_outliers": [],
+  "rho_all": -0.24463413733956207,
+  "p_all": 4.5184036699589217e-14,
+  "n_pan": 925,
+  "rho_cs": 0.3084400189663347,
+  "p_cs": 0.06326187706593257,
+  "n_cs": 37,
+  "fe_b10": -10.36003787213357,
+  "fe_lo10": -14.004943034673099,
+  "fe_hi10": -6.7151327095940445,
+  "fe_p": 2.534671031053034e-08,
+  "fe_n": 925,
+  "n_paired": 39,
+  "n_fell": 37,
+  "wilcoxon_p": 4.138928488828242e-08,
+  "median_chg": -34.03543384772332,
+  "big_falls": {
+    "Zimbabwe": -88.9,
+    "Namibia": -86.6,
+    "Sao Tome and Principe": -86.4
+  },
+  "big_rises": {
+    "Eritrea": 439.1,
+    "Madagascar": 365.7
+  },
+  "rise_base": {
+    "2000": {
+      "Eritrea": 19.0,
+      "Madagascar": 54.9
+    },
+    "2024": {
+      "Eritrea": 102.4,
+      "Madagascar": 255.4
+    }
+  },
+  "n_flagged": 51,
+  "n_yoy": 914,
+  "flagged_top": [
+    "Sao Tome and Principe 2024 (+202%)",
+    "Namibia 2017 (+178%)",
+    "Sao Tome and Principe 2011 (+168%)",
+    "Comoros 2024 (+159%)",
+    "Sao Tome and Principe 2008 (+158%)"
+  ],
+  "reg_2020": 5.389921638382544,
+  "reg_2019": 1.0091125405955692,
+  "itn_use_median_2024": 51.3,
+  "itn_use_median_2010": 28.53,
+  "iptp3_median_first": 15.0,
+  "iptp3_median_last": 46.0
+}
